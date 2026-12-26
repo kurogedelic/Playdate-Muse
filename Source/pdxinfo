@@ -1,0 +1,7 @@
+name=Playdate Muse Gadget
+author=Leo Kuroshita
+description=Muse Gadget on Playdate (no relay)
+bundleID=com.hugelton.playdate-muse
+version=0.4.1
+buildNumber=6
+imagePath=

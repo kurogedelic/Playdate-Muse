@@ -1,0 +1,7 @@
+build/
+*.pdx/
+Source/pdex.*
+secrets/
+pairing.json
+identity.json
+sdk_token

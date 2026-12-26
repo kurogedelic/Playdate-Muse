@@ -1,0 +1,19 @@
+Third party notices
+
+Monocypher (src/monocypher.c, src/monocypher.h)
+  Copyright (c) 2017-2020, Loup Vaillant
+  Dual licensed BSD-2-Clause OR CC0-1.0. Full text in the file headers.
+
+tiny-AES-c (src/aes.c, src/aes.h)
+  Public domain / Unlicense. See https://github.com/kokke/tiny-AES-c
+
+SHA-256 (src/sha256.c, src/sha256.h)
+  By Brad Conte, presented as is without guarantees (public domain style).
+
+Japanese bitmap font (Source/fonts/jp16.fnt, jp16-table-18-18.png)
+  Generated from Noto Sans CJK JP.
+  Noto Sans CJK is licensed under the SIL Open Font License 1.1.
+  https://openfontlicense.org
+
+Avatar image (Source/avatar.png)
+  Original artwork for this project, MIT licensed with the rest.

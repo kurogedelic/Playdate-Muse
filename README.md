@@ -1,5 +1,7 @@
 # Playdate-Muse
 
+![Playdate Muse](playdate-muse.jpg)
+
 Muse Gadget on the Panic Playdate, with no relay machine.
 
 The Playdate has Bluetooth hardware, but current firmware does not expose
